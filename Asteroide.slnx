@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Asteroide.vcxproj" />
+  <Project Path="Asteroide.vcxproj" Id="23078750-07ba-4204-be2e-cd05bbc36996" />
 </Solution>
